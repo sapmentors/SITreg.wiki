@@ -1,0 +1,3 @@
+# Architecture
+
+This project implements the backend services for the SAP Inside Track registration. It is built as a HANA XS application. The the front end UI will implemented in HCP HTML5 applications. For authentication they will use  Application-to-Application SSO (App2AppSSO) with Principal Propagation as described in this [setup guide](http://scn.sap.com/community/developer-center/cloud-platform/blog/2016/03/21/principal-propagation-between-html5-and-sap-hana-xs-on-sap-hana-cloud-platform).
