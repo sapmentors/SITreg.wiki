@@ -1,3 +1,5 @@
 # Architecture
 
 This project implements the backend services for the SAP Inside Track registration. It is built as a HANA XS application. The the front end UI will implemented in HCP HTML5 applications. For authentication they will use  Application-to-Application SSO (App2AppSSO) with Principal Propagation as described in this [setup guide](http://scn.sap.com/community/developer-center/cloud-platform/blog/2016/03/21/principal-propagation-between-html5-and-sap-hana-xs-on-sap-hana-cloud-platform).
+
+A proof of concept which can also be the basis for further prototyping is published also on GitHub with the Project [Native HANA PoC for anonymous, public and private XSODATA Service](https://github.com/gregorwolf/XSauthLevelPoC). Check it to get an understanding how the different access levels work in practice.
