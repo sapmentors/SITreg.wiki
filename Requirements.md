@@ -30,7 +30,8 @@
 ## Security
 
 * As the majority of SIT participants are SCN Members the SAP Cloud Identity should be should leveraged
-* Authenticated users can create create and update a registration
+* Authenticated user are automatically created using [App2AppSSO](http://scn.sap.com/community/developer-center/cloud-platform/blog/2016/03/21/principal-propagation-between-html5-and-sap-hana-xs-on-sap-hana-cloud-platform) with a default role to allow them the defined actions
+* SIT organizers have to reach out to the SITreg admins to get the organizer role assigned
 
 ## Scalability
 
