@@ -39,4 +39,4 @@
 
 ## References
 
-For the [SIThh](http://www.sithh.de) [Renald Wittwer](https://github.com/RenaldWittwer/) created a first [SIT Registration and Attendee List app](https://github.com/RenaldWittwer/SITApp). Check out the [registration page](http://www.sithh.de/sitreg/) and the [participant list](http://www.sithh.de/sitlist/).
+For the [sitHH](http://www.sithh.de) [Renald Wittwer](https://github.com/RenaldWittwer/) created a first [SIT Registration and Attendee List app](https://github.com/RenaldWittwer/SITApp). Check out the [registration page](http://www.sithh.de/sitreg/) and the [participant list](http://www.sithh.de/sitlist/).
