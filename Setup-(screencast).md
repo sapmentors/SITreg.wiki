@@ -4,6 +4,7 @@ Prerequisits
 - Access to SAP HCP with developer authorizations
 - Github Account
 
-# Create MDC Database
+### Create MDC Database
+Goto "Database & Schemas" and click on "New"
 
 
