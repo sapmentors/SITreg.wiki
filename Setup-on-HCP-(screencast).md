@@ -15,3 +15,7 @@ A few information about the new database are needed.
 * Choose a SYSTEM User password
 
 ![Create Databse](http://sithh.de/sitregScreencast/sitregScreencast002.jpg)
+
+After a few minutes the new Database should be created, as you can see in the Events
+
+![Event Log](http://sithh.de/sitregScreencast/sitregScreencast003.jpg)
