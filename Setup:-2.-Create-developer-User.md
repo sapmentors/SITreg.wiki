@@ -1,7 +1,7 @@
 This Setup guid is part of a series that explains, how to setup sap mentors/sitreg on HCP.
 
 
-For the development we need an User with the needed Role / Authorizations.
+For the development we need an User with the needed roles / authorizations.
 
 First you have to start the SAP HANA Cockpit from the Administration Tools. This first call gives your "system" User the needed roles / authorization
 
