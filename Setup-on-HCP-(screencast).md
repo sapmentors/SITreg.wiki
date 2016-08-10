@@ -9,5 +9,9 @@ Goto "Database & Schemas" and click on "New"
 
 ![Database & Schemas - New](http://sithh.de/sitregScreencast/sitregScreencast001.jpg)
 
+A few information about the new database are needed. 
+* In this case the Database ID is "dbsitreg", but can be chosen by you. 
+* Database System is "HANA MDC"
+* Choose a SYSTEM User password
 
-
+![Create Databse](http://sithh.de/sitregScreencast/sitregScreencast002.jpg)
