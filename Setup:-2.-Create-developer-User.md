@@ -14,4 +14,8 @@ The User is "system", the password is the password that you provided during the 
 
 ![Needed roles are assigned](http://sithh.de/sitregScreencast/sitregScreencast006.jpg)
 
-After the first call you can close the SAP HANA Cockpit, it is not needed for the moment. 
+After the first call you can close the SAP HANA Cockpit, it is not needed for the moment. Next open the SAP HANA Web-based Development Workbench from the Development Tools of the Database dbsitreg.
+To create the Developer User go into the Security section.
+
+![Call Security](http://sithh.de/sitregScreencast/sitregScreencast008.jpg)
+
