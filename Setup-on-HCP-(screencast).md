@@ -7,4 +7,7 @@ Prerequisits
 ### Create MDC Database
 Goto "Database & Schemas" and click on "New"
 
+![Database & Schemas - New](http://sithh.de/sitregScreencast/sitregScreencast001.jpg)
+
+
 
