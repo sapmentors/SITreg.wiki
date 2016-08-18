@@ -5,17 +5,17 @@ For the development we need an User with the needed roles / authorizations.
 
 First you have to start the SAP HANA Cockpit from the Administration Tools. This first call gives your "system" User the needed roles / authorization
 
-![Call SAP HANA Cockpit](http://sithh.de/sitregScreencast/sitregScreencast004.jpg)
+![Call SAP HANA Cockpit](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot004.jpg)
 
 The User is "system", the password is the password that you provided during the database creation
 ![Login](http://sithh.de/sitregScreencast/sitregScreencast007.jpg)
 
-![Needed roles are assigned](http://sithh.de/sitregScreencast/sitregScreencast005.jpg)
+![Needed roles are assigned](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot005.jpg)
 
-![Needed roles are assigned](http://sithh.de/sitregScreencast/sitregScreencast006.jpg)
+![Needed roles are assigned](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot006.jpg)
 
 After the first call you can close the SAP HANA Cockpit, it is not needed for the moment. Next open the SAP HANA Web-based Development Workbench from the Development Tools of the Database dbsitreg.
 To create the Developer User go into the Security section.
 
-![Call Security](http://sithh.de/sitregScreencast/sitregScreencast008.jpg)
+![Call Security](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot007.jpg)
 
