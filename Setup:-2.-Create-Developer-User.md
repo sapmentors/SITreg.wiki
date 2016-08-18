@@ -19,3 +19,6 @@ To create the Developer User go into the Security section.
 
 ![Call Security](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot008.jpg)
 
+Create a new User by right click on the User Node
+
+![Create User](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot009.jpg)
