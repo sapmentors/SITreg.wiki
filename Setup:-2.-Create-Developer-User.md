@@ -31,4 +31,6 @@ Actually we need more Roles - ToDo Assign roles for package creation -
 
 ![Create User](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot011.jpg)
 
-According to the [Package Privilege Options](https://help.sap.com/saphelp_hanaplatform/helpdata/en/76/1d44ef49df4b57bc81ead4ac0fb6b1/content.htm) we need more privileges to create packages
+According to the [Package Privilege Options](https://help.sap.com/saphelp_hanaplatform/helpdata/en/76/1d44ef49df4b57bc81ead4ac0fb6b1/content.htm) we need more privileges to create packages. Go to Package Privileges and assign the Root Package and mark all Privilegs.
+
+![Create User](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot012.jpg)
