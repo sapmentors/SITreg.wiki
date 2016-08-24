@@ -17,6 +17,6 @@ Login with your Github User, choose the project, Connect and Fetch
 
 ![Connect with Github project](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot016V2.jpg)
 
-After this you can see the source 
+After this you can see the source. "Activate all" of the package "sitreg" 
 
-![Source](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot017V2.jpg)
+![Source](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot018.jpg)
