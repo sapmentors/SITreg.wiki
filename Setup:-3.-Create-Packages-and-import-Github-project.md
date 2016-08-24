@@ -5,13 +5,13 @@ Logout the System User from the SAP HANA Development Workbench and login with th
 Start the Editor. Right click on node "Content" and choose "New -> Package" 
 
 ![New Package](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot013.jpg)
-![New Package Screen](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot014.jpg)
+![New Package Screen](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot014V2.jpg)
 
 Create the new Package "com", "sap", "sapmentors" and under this "sitreg"
 
 Now connect (Synchronize) the new Package "sitreg" with the Github Project sapmentors/SITreg
 
-![Connect with Github project](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot015.jpg)
+![Connect with Github project](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot015V2.jpg)
 
 Login with your Github User, choose the project, Connect and Fetch
 
