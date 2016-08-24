@@ -2,7 +2,12 @@ As we have created the new Developer User in the last cheapter, we can start now
 
 Logout the System User from the SAP HANA Development Workbench and login with the new created Development User.
 
-Start the Editor. Right click on node "Content" and choose "Add new package" 
+Start the Editor. Right click on node "Content" and choose "New -> Package" 
 
-![Add new package](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot013.jpg)
+![New Package](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot013.jpg)
+![New Package Screen](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot014.jpg)
+
+Create the new Package "sapmentors" and under this "sitreg"
+
+
 
