@@ -16,3 +16,7 @@ Now connect (Synchronize) the new Package "sitreg" with the Github Project sapme
 Login with your Github User, choose the project, Connect and Fetch
 
 ![Connect with Github project](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot016.jpg)
+
+After this you can see the source 
+
+![Source](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot017.jpg)
