@@ -9,8 +9,10 @@ Start the Editor. Right click on node "Content" and choose "New -> Package"
 
 Create the new Package "sapmentors" and under this "sitreg"
 
-Now connect the new Package "sitreg" with the Github Project sapmentors/SITreg
+Now connect (Synchronize) the new Package "sitreg" with the Github Project sapmentors/SITreg
 
 ![Connect with Github project](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot015.jpg)
 
+Login with your Github User, choose the project, Connect and Fetch
 
+![Connect with Github project](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot016.jpg)
