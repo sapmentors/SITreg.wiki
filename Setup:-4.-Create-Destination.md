@@ -1,0 +1,1 @@
+The frontend app accesses the backend data via the Destination HANAMDC. 
