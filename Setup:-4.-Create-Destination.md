@@ -6,7 +6,7 @@ The frontend app accesses the backend data via the Destination HANAMDC. To creat
 
 You can either create a "New Destination" and fill all fields by yourself or "Import Destination" from a file, that will described in the next steps.
 
-Create a textfile on your local computer, name it HANAMDC. Copy the following text into the file and the parts "<your-hana-mdc-host>" and "<user_on_HANAMDC>".
+Create a textfile on your local computer, name it HANAMDC. Copy the following text into the file and the parts "your-hana-mdc-host" and "user_on_HANAMDC".
 
 ```
 Type=HTTP
