@@ -18,3 +18,7 @@ ProxyType=Internet
 User=<user_on_HANAMDC>
 WebIDESystem=HANAMDC
 ```
+
+After the Import you have only to set the password.
+ 
+Hint: After creation of a new User with an initial password, you have to login once and change the password. 
