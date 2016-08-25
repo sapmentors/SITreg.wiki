@@ -22,3 +22,5 @@ WebIDESystem=HANAMDC
 After the Import you have only to set the password.
  
 Hint: After creation of a new User with an initial password, you have to login once and change the password. 
+
+For the application sapmentors/SITregParticipantList you need the destination HANAMDC_PUBLIC. The steps of creation are the same as already described.
