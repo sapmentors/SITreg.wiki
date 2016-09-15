@@ -23,9 +23,9 @@ Create a new User by right click on the User Node
 
 ![Create User](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot009.jpg)
 
-The new User needs Developer Roles. I assigned all Roles with "Developer" in it. (Feel free to correct this part)
+The new User needs Developer Roles. I assigned all Roles with "Developer" in it.
 
-![Assign Roles](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot010.jpg)
+![Assign Roles](https://raw.githubusercontent.com/henningrettenmaier/sitRegMedia/master/images/role_developer_hana_db.png)
 
 
 ![Create User](http://www.in-con.de/sapmentors/sitreg/sitregScreenshot011.jpg)
