@@ -6,6 +6,12 @@ Open the Catalog and locate the SITREG schema. Right click on the schema name an
 
 ![](images/Export.png)
 
+## Delete
+
+If you have an existing copy of SITREG in your HANA system, then remove the SITREG schema first the catalog. You do that by a right click on the schema, choose delete, switch to **Cascade** in the pop-up and click OK. Also delete the package sitreg below the package com/sap/sapmentors using the SAP HANA Web-based Development Workbench at path /sap/hana/ide/editor/.
+
 ## Restore
 
-If you have an existing copy of SITREG in your HANA system, then remove the SITREG schema first the catalog. Also delete the package sitreg below the package com/sap/sapmentors using the SAP HANA Web-based Development Workbench at path /sap/hana/ide/editor/.
+Right click on the catalog and choose import from the context menu. Click on the upload icon and choose the ZIP file you've downloaded during the backup. Click the **>>** icon to choose all objects for import. Confirm with **OK**.
+
+    GRANT SELECT  ON SCHEMA "SITREG" TO _SYS_REPO WITH GRANT OPTION;
