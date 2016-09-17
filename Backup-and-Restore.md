@@ -24,8 +24,8 @@ You will see the Job Log that shows the status of the import process:
 
 ![](images/Job-Log.png)
 
-After the import is finished open the SQL console and execute:
+After the import is finished open the SAP HANA User management at /sap/hana/ide/security/ open the user _SYS_REPO, switch to the tab **Object Privileges**, add the SITREG schema, tick the ALL checkbox and choose Grantable to Others **Yes**:
 
-    GRANT SELECT  ON SCHEMA "SITREG" TO _SYS_REPO WITH GRANT OPTION;
+![](images/_SYS_REPO.png)
 
 This is required to allow activation of the repository objects in the SAP HANA Web-based Development Workbench.
