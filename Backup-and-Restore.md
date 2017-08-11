@@ -2,7 +2,7 @@ For backup and restore we use the HANA Web Interface at the path /sap/hana/ide/c
 
 ## Backup
 
-Open the Catalog and locate the SITREG schema. Right click on the schema name and choose Export from the context menu. In the pop-up choose **Binary** for the **Column Table Format**. Then click OK to save the zip file to your local computer.
+Open the Catalog and locate the SITREG schema. Right click on the schema name and choose Export from the context menu. In the pop-up choose **Binary** (When your target HANA System has the same Version. Otherwise choose **CSV**) for the **Column Table Format**. Then click OK to save the zip file to your local computer.
 
 ![](images/Export.png)
 
