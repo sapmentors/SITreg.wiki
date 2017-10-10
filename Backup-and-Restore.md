@@ -12,7 +12,7 @@ If you have an existing copy of SITREG in your HANA system, then remove the SITR
 
 ![](images/Confirm-delete.png)
 
-Also delete the package sitreg below the package com/sap/sapmentors using the SAP HANA Web-based Development Workbench at path /sap/hana/ide/editor/. You have to choose **Force Delete** from the context menu.
+Also delete the package sitreg the package com/sap/sapmentors/sitreg using the SAP HANA Web-based Development Workbench at path /sap/hana/ide/editor/. You have to choose **Force Delete** from the context menu.
 
 ## Restore
 
